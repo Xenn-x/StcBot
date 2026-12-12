@@ -1,0 +1,8 @@
+node_modules/
+session/*
+temp/*
+database/audio_files/*
+database/sticker_audio.json
+!session/.gitkeep
+!temp/.gitkeep
+!database/audio_files/.gitkeep
